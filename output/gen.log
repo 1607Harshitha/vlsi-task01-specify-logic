@@ -1,0 +1,6 @@
+practice-data.csv: 16 valid rows, 0 rejected
+spec model vs expected_output mismatches: 0
+synthetic-negative.csv: 0 accepted, 2 rejected
+  REJECTED line 2 S01_SYNTHETIC_MISSING: invalid fields ['input_b'] values {'reset': '0', 'enable': '1', 'input_a': '1', 'input_b': '', 'expected_output': ''}
+  REJECTED line 3 S02_SYNTHETIC_NONBINARY: invalid fields ['input_a'] values {'reset': '0', 'enable': '1', 'input_a': '2', 'input_b': '1', 'expected_output': ''}
+gen.py exit: 0

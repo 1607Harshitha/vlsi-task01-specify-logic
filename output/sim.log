@@ -1,0 +1,41 @@
+VCD info: dumpfile logs/wave.vcd opened for output.
+RESULT CLK1_power_up_y_is_X expected=x observed=x PASS
+CASE T01 reset=0 enable=0 a=0 b=0
+RESULT T01 expected=0 observed=0 PASS
+CASE T02 reset=0 enable=0 a=0 b=1
+RESULT T02 expected=0 observed=0 PASS
+CASE T03 reset=0 enable=0 a=1 b=0
+RESULT T03 expected=0 observed=0 PASS
+CASE T04 reset=0 enable=0 a=1 b=1
+RESULT T04 expected=0 observed=0 PASS
+CASE T05 reset=0 enable=1 a=0 b=0
+RESULT T05 expected=0 observed=0 PASS
+CASE T06 reset=0 enable=1 a=0 b=1
+RESULT T06 expected=0 observed=0 PASS
+CASE T07 reset=0 enable=1 a=1 b=0
+RESULT T07 expected=0 observed=0 PASS
+CASE T08 reset=0 enable=1 a=1 b=1
+RESULT T08 expected=1 observed=1 PASS
+CASE T09 reset=1 enable=0 a=0 b=0
+RESULT T09 expected=0 observed=0 PASS
+CASE T10 reset=1 enable=0 a=0 b=1
+RESULT T10 expected=0 observed=0 PASS
+CASE T11 reset=1 enable=0 a=1 b=0
+RESULT T11 expected=0 observed=0 PASS
+CASE T12 reset=1 enable=0 a=1 b=1
+RESULT T12 expected=0 observed=0 PASS
+CASE T13 reset=1 enable=1 a=0 b=0
+RESULT T13 expected=0 observed=0 PASS
+CASE T14 reset=1 enable=1 a=0 b=1
+RESULT T14 expected=0 observed=0 PASS
+CASE T15 reset=1 enable=1 a=1 b=0
+RESULT T15 expected=0 observed=0 PASS
+CASE T16 reset=1 enable=1 a=1 b=1
+RESULT T16 expected=0 observed=0 PASS
+RESULT MISS1_enable1_b_missing_y_is_X expected=x observed=x PASS
+RESULT MISS2_enable0_masks_missing_b_y_0 expected=0 observed=0 PASS
+RESULT RST1_run_y_1 expected=1 observed=1 PASS
+RESULT RST2_sync_no_change_before_edge_y_1 expected=1 observed=1 PASS
+RESULT RST3_y_0_after_edge_with_reset expected=0 observed=0 PASS
+RESULT RST4_release_y_1 expected=1 observed=1 PASS
+tb/tb_ctrl.v:49: $finish called at 216000 (1ps)

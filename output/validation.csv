@@ -1,0 +1,10 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (T08: reset=0,enable=1,a=1,b=1)",y=1 after next rising edge,y=1,PASS,logs/sim.log line 'RESULT T08'; waveform logs/wave.vcd
+T01b,"Normal input, reset dominance (T16: reset=1, all others 1)",y=0,y=0,PASS,logs/sim.log line 'RESULT T16'
+T01c,All 16 practice rows vs expected_output,16/16 match,16/16 match,PASS,"logs/sim.log, logs/gen.log, spec/truth_table.csv"
+T02,Missing or empty input: synthetic S01 (input_b empty) in loader,"Row rejected, not defaulted",Rejected (see gen.log),PASS,logs/gen.log; input/synthetic-negative.csv
+T02b,"Missing input in RTL: enable=1,a=1,b=X",y=X (not silently 0/1),y=x,PASS,logs/sim.log 'RESULT MISS1'
+T03,"Constraint violation: synthetic S02 (input_a=2, non-binary)",Row rejected,Rejected (see gen.log),PASS,logs/gen.log; input/synthetic-negative.csv
+T03b,Constraint violation: reset asserted mid-cycle (synchronous-reset assumption),"y stays 1 until next rising edge, then 0","before edge y=1, after edge y=0",PASS,logs/sim.log 'RESULT RST2/RST3'; logs/wave.vcd
+T04,Power-up: output before first clock edge,y=X (no reset-less initial value assumed),y=x,PASS,logs/sim.log 'RESULT CLK1'
+T05,Reset release with enable/a/b=1,y=1 at next edge,y=1,PASS,logs/sim.log 'RESULT RST4'
